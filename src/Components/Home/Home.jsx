@@ -40,7 +40,7 @@ export default function Home() {
         <img
           src={logo2}
           alt="logo"
-          className="h-42 md:px-15 md:w-100 pr-0 py-0 mb-0 "
+          className="h-56 md:px-15 md:w-full pr-0 py-0 mb-0  "
         />
 
         
