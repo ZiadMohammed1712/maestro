@@ -47,6 +47,16 @@ export default function Home() {
 
         <div className="flex flex-col gap-4 w-64 my-4">
    
+        <a
+            href="https://www.maestro-burger.com"
+            target="_blank"
+            className="flex items-center font-semibold hover:font-bold justify-center gap-5 bg-[#E9950C] text-black py-3 rounded-lg hover:scale-105 transition"
+          >
+            {" "}
+            <FaBookOpen  size={22} />  Menu {" "}
+          </a>{" "}
+          
+          
           <a
             href="https://www.facebook.com/maestroburgeregy/"
             target="_blank"
@@ -74,14 +84,7 @@ export default function Home() {
           </a>
 
           
-          <a
-            href="https://www.maestro-burger.com"
-            target="_blank"
-            className="flex items-center font-semibold hover:font-bold justify-center gap-5 bg-[#E9950C] text-black py-3 rounded-lg hover:scale-105 transition"
-          >
-            {" "}
-            <FaBookOpen  size={22} />  Menu {" "}
-          </a>{" "}
+          
 
 <a
   href="tel:01222239983"
