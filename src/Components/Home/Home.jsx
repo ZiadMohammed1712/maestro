@@ -71,15 +71,17 @@ export default function Home() {
           >
             {" "}
             <FaTiktok size={20} />  Tiktok{" "}
-          </a>{" "}
+          </a>
 
-<a
-  href="tel:01153526455"
-  className="flex items-center font-semibold hover:font-bold justify-center gap-3 bg-[#ffffff] text-black py-3 rounded-lg hover:scale-105 transition"
->
-  <FaPhoneAlt size={20} />
-  01153526455
-</a>
+          
+          <a
+            href="https://www.maestro-burger.com"
+            target="_blank"
+            className="flex items-center font-semibold hover:font-bold justify-center gap-5 bg-[#FFFF00]  py-3 rounded-lg hover:scale-105 transition"
+          >
+            {" "}
+            <TbWorld  size={22} />  Website {" "}
+          </a>{" "}
 
 <a
   href="tel:01222239983"
@@ -106,14 +108,6 @@ export default function Home() {
           </a>{" "}
   
   
-          <a
-            href="https://www.maestro-burger.com"
-            target="_blank"
-            className="flex items-center font-semibold hover:font-bold justify-center gap-5 bg-[#ffffff] text-black py-3 rounded-lg hover:scale-105 transition"
-          >
-            {" "}
-            <TbWorld  size={22} />  Website {" "}
-          </a>{" "}
         
         </div>
       </div>
