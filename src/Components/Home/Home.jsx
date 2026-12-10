@@ -77,7 +77,7 @@ export default function Home() {
           <a
             href="https://www.maestro-burger.com"
             target="_blank"
-            className="flex items-center font-semibold hover:font-bold justify-center gap-5 bg-[#FFFF00]  py-3 rounded-lg hover:scale-105 transition"
+            className="flex items-center font-semibold hover:font-bold justify-center gap-5 bg-[#FFFF00] text-black py-3 rounded-lg hover:scale-105 transition"
           >
             {" "}
             <TbWorld  size={22} />  Website {" "}
